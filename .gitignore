@@ -1,0 +1,8 @@
+*.bak
+*-bak.kicad_sch
+*-bak.kicad_pcb
+*.bck
+*.tmp
+*.kicad_prl
+*.kicad_sch-bak
+fp-info-cache
